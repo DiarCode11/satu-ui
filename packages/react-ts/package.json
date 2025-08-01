@@ -1,0 +1,20 @@
+{
+  "name": "@satu-ui/react-ts",
+  "version": "0.1.1",
+  "description": "Komponen SatuUI untuk React + TypeScript",
+  "keywords": ["satu-ui", "react", "typescript", "ui", "components"],
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "satu-ui-react-ts": "./cli.js"      
+  },
+  "files": [
+    "components",
+    "cli.js"                           
+  ],
+  "dependencies": {},
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

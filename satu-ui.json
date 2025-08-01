@@ -1,0 +1,5 @@
+{
+  "framework": "react",
+  "language": "ts",
+  "package": "@satu-ui/react-ts"
+}
